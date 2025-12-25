@@ -17,3 +17,5 @@ Define maximum message size:
 
 Define encoding (UTF-8 text for v1)
     - UTF-8 -- 1 byte per character
+
+### Does the bufferl.size include the payload size ? no
